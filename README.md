@@ -10,10 +10,11 @@ I like the unglamorous problems, such as why two totals don't match, why a payme
 **Frontend:** React, TypeScript, JavaScript<br>
 **Tools:** Git, Docker, GitHub Actions, Claude and MCP
 
-### Featured project
+### Featured projects
 
 | Project | What it solves |
 |---|---|
+| [odoo-contact-duplicate-finder](https://github.com/RufaidaJaman/odoo-contact-duplicate-finder) | The same customer gets entered twice, so their orders and dues are split. It finds those pairs even when the phone format or spelling differs, and says why they match. Odoo 19, Python. |
 | [devtasks](https://github.com/RufaidaJaman/devtasks) | Developers forget what they did last week. It turns Git commits and AI coding chats into a daily task log, on your own machine. Python, SQLite. |
 
 ### About my work here
